@@ -169,3 +169,5 @@ gro-hit/
 | Speech | Web Speech API (Synthesis & Recognition for Indian accents) |
 | Offline | Service Worker (v4 Cache API + IndexedDB background sync) |
 | Localization | 23 Indian languages via custom `i18n.js` with RTL & native scripts |
+
+https://gro-hit-7unuujhvqf3wntjicvemhx.streamlit.app/
